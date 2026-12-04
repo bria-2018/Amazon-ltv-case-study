@@ -86,15 +86,17 @@ section{padding:110px 0;scroll-margin-top:90px;position:relative}
 @media(max-width:420px){.logo img{width:140px}.btn.sm{padding:8px 34px 8px 14px;font-size:.78rem}.btn.sm::after{right:14px}}
 
 /* HERO */
-.hero{padding:56px 0 96px;background:radial-gradient(900px 500px at 85% -5%,#ffe9e6 0,transparent 60%),radial-gradient(700px 420px at 5% 10%,#efefef 0,transparent 60%),#fff;overflow:hidden;text-align:center}
+.hero{padding:56px 0 96px;background:radial-gradient(900px 500px at 85% -5%,#ffe9e6 0,transparent 60%),radial-gradient(700px 420px at 5% 10%,#efefef 0,transparent 60%),#fff;overflow:hidden;text-align:left}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:64px;align-items:center}
+@media(max-width:960px){.hero-grid{grid-template-columns:1fr;gap:48px}}
 .crumbs{font-size:.82rem;color:var(--soft);margin-bottom:34px;font-weight:600}
 .crumbs a{text-decoration:none;color:var(--mute)}
 .crumbs a:hover{color:var(--red)}
-.hero h1{font-size:clamp(2.5rem,6.2vw,5rem);font-weight:600;max-width:15ch;margin:0 auto;letter-spacing:-.035em;line-height:1.04}
-.hero .lead{font-size:1.18rem;color:var(--mute);margin:28px auto 0;max-width:62ch}
+.hero h1{font-size:clamp(2.3rem,4.6vw,3.9rem);font-weight:600;max-width:none;margin:0;letter-spacing:-.035em;line-height:1.06}
+.hero .lead{font-size:1.12rem;color:var(--mute);margin:26px 0 0;max-width:54ch}
 .hero .lead a{color:var(--ink);font-weight:600;text-decoration:underline;text-decoration-color:var(--red);text-underline-offset:4px}
-.hero .btns{justify-content:center;margin-top:38px}
-.stage{position:relative;margin:72px auto 0;max-width:1040px;padding-bottom:0}
+.hero .btns{justify-content:flex-start;margin-top:34px}
+.stage{position:relative;margin:0;max-width:none;padding-bottom:0}
 .browser{background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow-lg);overflow:hidden;text-align:left}
 .browser .tb{display:flex;align-items:center;gap:7px;padding:14px 18px;background:#fbfaf8;border-bottom:1px solid var(--line)}
 .browser .tb i{width:10px;height:10px;border-radius:50%;background:#e5e2dc}
@@ -106,8 +108,8 @@ section{padding:110px 0;scroll-margin-top:90px;position:relative}
 .pill b em{font-family:var(--display);font-style:normal;font-weight:600;color:var(--red)}
 .pill span{display:block;margin-top:6px;font-size:.78rem;color:var(--mute);font-weight:600;line-height:1.35}
 .pill small{color:var(--coral-d);font-weight:700;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase}
-.p1{left:-40px;top:90px}.p2{right:-36px;top:200px;animation-delay:-3s}.p3{left:60px;bottom:40px;animation-delay:-5s}
-@media(max-width:1100px){.p1{left:-6px}.p2{right:-6px}}
+.p1{left:-34px;top:46px}.p2{right:-14px;top:-24px;animation-delay:-3s}.p3{left:28px;bottom:-26px;animation-delay:-5s}
+@media(max-width:1100px){.p1{left:-10px}}
 @media(max-width:820px){.pill{position:static;display:inline-block;margin:10px 5px 0;animation:none}.stage{display:flex;flex-direction:column}.stage .pills{order:2;text-align:center}.pill b{font-size:1.5rem}}
 
 /* OVERVIEW STRIP */
@@ -330,18 +332,18 @@ footer .copy{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
 
 <div class="hero"><div class="wrap">
   <div class="crumbs"><a href="https://www.commercepundit.com/work/">Case Studies</a> &nbsp;/&nbsp; Amazon LTV</div>
-  <h1>From raw Amazon orders to <em>customer lifetime value</em> in one dashboard</h1>
+  <div class="hero-grid"><div class="hero-copy"><h1>From raw Amazon orders to <em>customer lifetime value</em> in one dashboard</h1>
   <p class="lead">Commerce Pundit built a custom <a href="https://www.commercepundit.com/dot-net-development-services/">.NET</a> analytics platform that pulls data from the Amazon USA Marketplace and turns it into sales reports, repeat-buyer intelligence and profit-aware LTV, so sellers know exactly who to retarget and what to promote.</p>
   <div class="btns"><a class="btn dark" href="https://www.commercepundit.com/personalized-strategy-consultation">Get your free quote</a><a class="btn ghost" href="#reports">Explore the reports</a></div>
 
-  <div class="stage">
+  </div><div class="stage">
     <div class="pills" role="group" aria-label="Headline results">
       <div class="pill p1 float"><small>Repeat buyers</small><b>28<em>%</em></b><span>Repeat-buyer growth<br>Month over month</span></div>
       <div class="pill p2 float"><small>Profit-aware</small><b>3.4<em>x</em></b><span>12-month LTV<br>vs first order</span></div>
       <div class="pill p3 float"><small>By ASIN</small><b>42<em>%</em></b><span>Cross-sale rate</span></div>
     </div>
     <div class="browser"><div class="tb"><i></i><i></i><i></i><span>Amazon LTV dashboard</span></div>
-      <div class="shot"><img src="hero-dashboard.jpg" alt="Amazon LTV analytics dashboard with repeat buyers, 12-month LTV and cross-sale KPIs" width="1376" height="768"></div></div>
+      <div class="shot"><img src="hero-dashboard.jpg" alt="Amazon LTV analytics dashboard with repeat buyers, 12-month LTV and cross-sale KPIs" width="1376" height="768"></div></div></div>
   </div>
 </div></div>
 
